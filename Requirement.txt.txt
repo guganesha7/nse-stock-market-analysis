@@ -1,0 +1,10 @@
+pandas
+matplotlib
+seaborn
+yfinance
+jugaad-data
+pandas_ta
+sqlalchemy
+pymysql
+mysql-connector-python
+openpyxl
